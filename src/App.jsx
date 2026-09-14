@@ -15,9 +15,9 @@ const App = () => {
       <AuthProvider>
         <CartProvider>
           <ErrorBoundary>
-            <div className="min-h-screen bg-[#f5f2ee] text-slate-900 antialiased">
+            <div className="min-h-screen bg-[var(--surface)] text-slate-900 antialiased">
               <Header />
-              <main className="relative">
+              <main className="relative pt-[var(--header-h)]">
                 <Routes>
                   <Route path="/" element={<MainContent />} />
                   <Route path="/product/:productId" element={<ProductDetail />} />

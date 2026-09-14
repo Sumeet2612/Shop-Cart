@@ -6,19 +6,16 @@ const Subheader1 = () => {
     <div className='top-utility-bar'>
       <div className='announcement-badge'>
         <span className='promo-tag'>Offer</span>
-        <span>Free express delivery across India on orders above Rs. 3,999.</span>
+        <span>Free express delivery on orders above ₹3,999 across India</span>
       </div>
-
       <div className='utility-nav-group'>
+        <div className='utility-item'>Support</div>
         <div className='utility-item'>
-          <span>Support</span>
-        </div>
-        <div className='utility-item'>
-          <span>India</span>
+          India
           <span className='utility-chevron'>▾</span>
         </div>
         <div className='utility-item'>
-          <span>Mumbai</span>
+          Mumbai
           <span className='utility-chevron'>▾</span>
         </div>
       </div>
